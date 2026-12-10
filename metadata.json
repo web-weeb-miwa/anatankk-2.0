@@ -1,0 +1,6 @@
+{
+  "name": "ANANTANK — Indian Numerology, Vedic Astrology & Vastu",
+  "description": "ANANTANK — The Cosmic Manuscript. Indian Numerology (Ank Shastra), Vedic Astrology (Jyotish), Vastu Shastra consultations, interactive calculators, and structured courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
